@@ -2,7 +2,7 @@ import gradio as gr
 from pathlib import Path
 from transformers import pipeline
 
-MODEL_ID = "datalab-comp-ynov/s04-tri-dechets-groupeA"  # à adapter
+MODEL_ID = "ynov/datalab-s04-tri-dechets-groupeA"  # à adapter
 clf = pipeline("image-classification", model=MODEL_ID)
 
 def predict(img):
