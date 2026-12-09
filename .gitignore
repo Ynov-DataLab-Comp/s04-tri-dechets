@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Artefacts d'entraînement : sur le Hub, pas sur Git
+outputs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+wandb/
+
+# Secrets et divers
+.env
+.DS_Store
+Thumbs.db
